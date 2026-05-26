@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "ClipShare",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "description": "Share content from your browser to your mobile device",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
